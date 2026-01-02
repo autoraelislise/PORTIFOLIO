@@ -1,0 +1,102 @@
+/* Fundo mais amarelado/creme para não cansar a vista (estilo Kindle/Livro) */
+.reading-mode {
+    background-color: #f9f7f2;
+    padding: 40px 20px;
+}
+
+.book-container {
+    max-width: 750px;
+    margin: 0 auto;
+    background: white;
+    padding: 60px;
+    border-radius: 40px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+    border-bottom: 8px solid var(--primary-pink); /* Detalhe rosa no final */
+}
+
+/* Botão Voltar Divertido */
+.back-pill {
+    position: fixed;
+    top: 30px;
+    left: 30px;
+    background: var(--primary-pink);
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-family: var(--font-fun);
+    box-shadow: var(--shadow-soft);
+    transition: 0.3s;
+    z-index: 100;
+}
+
+.back-pill:hover {
+    transform: translateX(-10px);
+    background: var(--dark-pink);
+}
+
+/* Títulos e Meta */
+.book-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.genre-tag {
+    font-family: var(--font-fun);
+    color: var(--primary-pink);
+    background: var(--soft-pink);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+.book-header h1 {
+    font-family: var(--font-titles);
+    font-size: 3.2rem;
+    margin: 20px 0;
+    color: #222;
+}
+
+.mini-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+/* O Texto em si */
+.book-content p {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    line-height: 1.9;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+/* Letra Capitular (Estilo Clássico) */
+.drop-cap {
+    float: left;
+    font-family: var(--font-titles);
+    font-size: 5rem;
+    line-height: 4rem;
+    padding-right: 12px;
+    color: var(--primary-pink);
+}
+
+blockquote {
+    font-family: var(--font-body);
+    font-style: italic;
+    font-size: 1.5rem;
+    border-left: 5px solid var(--accent-yellow);
+    margin: 40px 0;
+    padding-left: 30px;
+    color: #555;
+}
+
+.divider {
+    text-align: center;
+    font-size: 2rem;
+    margin: 40px 0;
+}
